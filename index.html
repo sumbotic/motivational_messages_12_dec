@@ -1,0 +1,38 @@
+<html>
+<head>
+	<title>Motivational Messages</title>
+	<style>
+		*{font-size:40px; margin: auto; text-align: center; font-family: Arial, sans-serif;}
+		body{background-color: black; color: white;}
+		.container{border:solid; width: 60%; padding: 2%;}
+		.cont{border:solid; width: 30%; padding: 2%; border-radius: 30px;}
+		.btn{width:20%; margin:2%; border-radius:30px;}
+		.btn:hover{color: black; background-color: white;}
+	</style>
+</head>
+
+<body>
+	<br/>
+	<div class="cont">
+	<h1> Motivational Messages </h2>
+	</div>
+	<br/>
+	<div class="container">
+		<form onsubmit="show()">
+		<input type="submit" value="Generate" class="btn"/>
+		</form>
+	<br/>
+	<h2 id="msg"></h2>
+	</div>
+
+	<script>
+		function show(){
+			event.preventDefault();
+			let msg = document.getElementById("msg");
+			let messages = ["JUST DO IT⚡", "TALENT WITHOUT HARDWORK IS NOTHING💪", "GO LITTLE ROCKSTAR🫡", "I WILL WIN🥇", "1% IMPROVEMENT EVERYDAY🏆", "NOTHING CHANGES UNTIL NOTHING CHANGES🌸", "BREAK THE LOOP TODAY OR IT'LL REPEAT TOMORROW♾️"];
+			let r = parseInt(Math.random()*messages.length);
+			msg.innerHTML = messages[r];
+		}
+	</script>
+</body>
+</html>
